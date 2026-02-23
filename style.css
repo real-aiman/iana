@@ -1,0 +1,185 @@
+.header-content{
+  background-color: #7ca1c9;
+}
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    height: 50px;
+}
+
+.top-nav a {
+    text-decoration: none;
+    color: #005581;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+/* Layout */
+.main-layout {
+    display: flex;
+    margin-top: 30px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    flex-shrink: 0;
+}
+
+.nav-title {
+    font-weight: bold;
+    color: #666;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.side-nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+.side-nav li a {
+    display: block;
+    padding: 5px 0;
+    color: #005581;
+    text-decoration: none;
+}
+
+.side-nav li a.active {
+    font-weight: bold;
+    color: #333;
+}
+
+/* Content */
+.content {
+    flex-grow: 1;
+    padding-left: 40px;
+}
+
+h1 {
+    font-size: 26px;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 18px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+
+a {
+    color: #005581;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Table */
+.idn-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.idn-table th {
+    text-align: left;
+    font-size: 11px;
+    color: #777;
+    border-bottom: 2px solid #ddd;
+    padding: 8px;
+}
+
+.idn-table td {
+    padding: 12px 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.punycode {
+    font-family: monospace;
+    color: #005581;
+}
+.iana-footer {
+    background-color: #f0f0f0; /* Light grey background */
+    padding: 30px 10% 20px 10%;
+    font-family: Arial, sans-serif;
+    color: #444;
+}
+
+.footer-row {
+    display: flex;
+    margin-bottom: 12px;
+    align-items: flex-start;
+}
+
+.label {
+    width: 180px; /* Fixed width for labels to keep links aligned */
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px; /* Links ke darmiyan gap */
+}
+
+.links a {
+    text-decoration: none;
+    color: #004a99; /* IANA typical link blue */
+    font-size: 13.5px;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.footer-divider {
+    border: 0;
+    border-top: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+.footer-bottom {
+    font-size: 12.5px;
+    line-height: 1.5;
+}
+
+.legal-links {
+    margin-top: 10px;
+}
+
+.legal-links a {
+    margin-right: 20px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
